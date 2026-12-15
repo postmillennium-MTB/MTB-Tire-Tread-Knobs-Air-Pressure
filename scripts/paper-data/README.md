@@ -1,6 +1,6 @@
 # How the paper's numbers got into the tool
 
-Source: Dressel & Sadauckas (2020), *Appl. Sci.* **10**, 3156 — `applsci-10-03156-v2.pdf` in the repo root.
+Source: Dressel & Sadauckas (2020), *Appl. Sci.* **10**, 3156 — `studies/applsci-10-03156-v2.pdf`.
 The paper prints coefficients for exactly one tire (Fig. 3). Everything else was read off its plots.
 
 | Data | Where in the paper | How |
@@ -14,7 +14,7 @@ The paper prints coefficients for exactly one tire (Fig. 3). Everything else was
 | End of the measured (solid) range of each curve | Fig. 6, 12 | read |
 
 ## Procedure (Fig. 16 / 17)
-1. Render the figure page at 300 dpi: `pdftoppm -r 300 -f 19 -l 19 -png applsci-10-03156-v2.pdf pg`.
+1. Render the figure page at 300 dpi: `pdftoppm -r 300 -f 19 -l 19 -png studies/applsci-10-03156-v2.pdf pg`.
 2. `find_plot_frames.py pg-19.png 450` finds each plot frame; gridline rows give the axis calibration
    (e.g. Fig. 17a: y = (1871.5 − px)/24.2 for 0–25 1/rad; x = (px − 559)/10.217 psi).
 3. `digitize_markers.py` classifies pixels by marker colour (blue, red, cyan, magenta, green, gold, orange) and returns the
