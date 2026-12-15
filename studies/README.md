@@ -52,4 +52,4 @@ Downloaded from the authors' institutional or publisher repositories. Most cover
 
 - Zenodo Magic Formula parameter set for bicycle tires: https://zenodo.org/records/7920415 (download blocked from the build sandbox; add manually if wanted).
 - Pacejka, H. B., *Tire and Vehicle Dynamics* (2nd ed., 2006, Butterworth-Heinemann), and Cossalter, V., *Motorcycle Dynamics* (the FastBike reference): books, not freely available.
-- Macdermid, P. W., Fink, P. W. & Stannard, S. R. (2015), "The influence of tyre characteristics on measures of rolling performance during cross-country mountain biking", *Journal of Sports Sciences* 33(3), 277-285: the paper Macdermid et al. cite for the tire-volume method.
+- Macdermid, P. W., Fink, P. W. & Stannard, S. R. (2015), "The influence of tyre characteristics on measures of rolling performance during cross-country mountain biking", *Journal of Sports Sciences* 33(3), 277-285, https://doi.org/10.1080/02640414.2014.942682: the paper Macdermid et al. cite for the tire-volume method. Not open access (paywalled), so it cannot be stored here.
