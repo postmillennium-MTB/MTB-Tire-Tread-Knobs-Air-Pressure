@@ -27,6 +27,7 @@ Downloaded from the authors' institutional repositories (open access or accepted
 | `dellorto2024_vsd_city_cargo_magic_formula.pdf` | Dell'Orto, Mastinu, Happee & Moore (2024), *Measurement of the lateral characteristics and identification of the Magic Formula parameters of city and cargo bicycle tyres*, Vehicle System Dynamics. DOI 10.1080/00423114.2024.2338143. VeTyT indoor rig; lateral force and self-aligning torque at camber -5°, 0°, 5°, with load and pressure varied. The closest published analogue to the 2020 paper's method. |
 | `dellorto_dissertation_bicycle_tyre_lateral.pdf` | Dell'Orto, TU Delft dissertation, *Bicycle tyre lateral characteristics and their effect on bicycle dynamics* (253 pages). Test bench, dataset and Magic Formula identification. DOI 10.4233/uuid:dc549b99-0b00-4f24-995b-94a44cbf5caa. |
 | `dellorto2023_racing_bicycle_tyres.pdf` | Dell'Orto, Ballo, Mastinu, Gobbi & Magnani (2023), *Racing bicycle tyres: influence on mechanical characteristics of internal pressure, vertical force, speed and temperature*, Eur. J. Mech. A/Solids 100, 105010. DOI 10.1016/j.euromechsol.2023.105010. Includes the rim-stiffness effect on cornering stiffness (relevant to the 22 mm vs 25 mm rim cases in the 2020 paper). |
+| `dressel2013_measuring_modeling_bicycle_tires_thesis.pdf` | Dressel (2013), *Measuring and Modeling the Mechanical Properties of Bicycle Tires*, PhD dissertation, University of Wisconsin-Milwaukee (513 pages). Reference [1] of the 2026 abstract. Compared published bicycle tire stiffness data, which seldom agree with each other. Compressed from the 30 MB original (images downsampled) to fit GitHub's 25 MB web-upload limit; text is unchanged. |
 
 ### Motorcycle tire models (camber twisting moment, FastBike context)
 
@@ -38,7 +39,6 @@ Downloaded from the authors' institutional repositories (open access or accepted
 
 ### Not downloaded (blocked or not open access)
 
-- Wisconsin thesis, *Measuring and Modeling the Mechanical Properties of Bicycle Tires*: https://core.ac.uk/download/217184479.pdf (download blocked from the build sandbox; add manually if wanted). Useful for its comparison of published stiffness data, which seldom agree.
 - Zenodo Magic Formula parameter set for bicycle tires: https://zenodo.org/records/7920415 (download blocked from the build sandbox).
 - Pacejka, *Tire and Vehicle Dynamics*, and Cossalter, *Motorcycle Dynamics* (the FastBike reference): books, not freely available.
 
