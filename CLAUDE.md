@@ -86,7 +86,7 @@ they did before it. Mind the specificity trap in the standard: the default theme
 
 ## Model integrity
 
-The tool **has no physics model of its own.** It shows the paper's numbers (`applsci-10-03156-v2.pdf`, in the repo) and nothing else. Read the PDF before making any claim about what "the paper says".
+The tool **has no physics model of its own.** It shows the paper's numbers (`studies/applsci-10-03156-v2.pdf`, in the repo) and nothing else. Read the PDF before making any claim about what "the paper says".
 
 - All data lives in the `PAPER DATA` block of `index.html` (`CONFIGS`). Every value carries a tier — **printed** (typed in the paper: Fig. 3 baseline coefficients, Fig. 5 patch sizes), **read** (digitized from Fig. 16/17, ±3–5 %), **estimated** (`t_w` of non-baseline tires, from Fig. 6d/12d), **assumed** (reused outside the condition measured). The UI states the tier next to the numbers; keep it honest.
 - Method, calibrations and scripts: `scripts/paper-data/`. To correct a value, edit the table there, re-run `gen_configs.py`, paste the block, and re-check it against the printed numbers.
