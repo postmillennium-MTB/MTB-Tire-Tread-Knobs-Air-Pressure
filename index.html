@@ -659,7 +659,7 @@ input[type=range]{touch-action:pan-y;}   /* horizontal drag = slider, vertical d
 
 <!-- FIRST-VISIT NUDGE (dismissible, remembered per browser) -->
 <div class="nudge-banner" id="nudgeBanner" style="display:none;">
-  💡 Try flipping <b>Comparison Mode</b> above to see two tire setups side-by-side.
+  <span>💡 Try flipping <b>Comparison Mode</b> above to see two tire setups side-by-side.</span>
   <button class="nudge-close" onclick="dismissNudge()" aria-label="Dismiss">×</button>
 </div>
 
@@ -1760,7 +1760,7 @@ function updateNarrative(){
 function update(){
   renderCurves(); renderPressure(); renderReadouts(); renderFootprint();
   renderProfile(); renderKnobModel(); renderStatic();
-  updateSummary(); updateDeltas(); updateNarrative();
+  updateSummary(); updateDeltas(); updateNarrative(); refreshPresetChips();
 }
 function updateSummary(){
   $('sumA').textContent = selLabel(selA);
@@ -1915,7 +1915,7 @@ function cycleTheme(){
   T = THEMES[currentTheme];
   applyThemeVars();
   applyThemeCharts();
-  update();
+  if (CHARTS.cFy) update();   // pressed before the charts exist: they are built with this theme on load
 }
 
 /* ═══════════════════════════════════════════════
