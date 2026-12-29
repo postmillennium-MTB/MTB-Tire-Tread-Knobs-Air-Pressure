@@ -91,3 +91,9 @@ Dressel and Sadauckas measured five mountain bike tire sizes — 29×2.3″, 29�
 
 - Data and models: Dressel & Sadauckas (2020), CC BY 4.0 (MDPI).
 - The Windows 98 look was inspired by [98.css](https://jdan.github.io/98.css/) by Jordan Scales. The CSS here is hand-written for this tool; no 98.css code or assets are used.
+
+## License
+
+© 2026 Post Millennium Renaissance. All rights reserved. Patent documents and third-party images are not covered.
+
+Code, data, studies and images by others stay with their owners, under their own licenses. See [LICENSE](LICENSE).
